@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2> Welcome {{ request.user.username }}</h2>
+<p>Role: {{ request.user.role }}</p>
+
+<div class="row mt-4">
+
+    <div class="col-md-3">
+        <div class="card bg-primary text-white p-3 text-center">
+            <h5>Total Leads</h5>
+            <h2>{{ stats.total_leads}}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-success text-white p-3 text-center">
+            <h5>Converted</h5>
+            <h2>{{ stats.converted_leads}}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-warning text-dark p-3 text-center">
+            <h5>Revenue</h5>
+            <h2>${{ stats.revenue }}</h2>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

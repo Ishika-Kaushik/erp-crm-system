@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Lead</title>
+    <style>
+        body {font-family: Arial; margin: 40px;}
+        form {
+            width: 400px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background: #f9f9f9;
+
+        }
+        label {
+            font-weight: bold;
+
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            background: #2c3e50;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            
+        }
+    </style>
+</head>
+<body>
+
+<h2>Add New Lead</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <label>Name:</label> {{ form.name }} <br><br>
+    <label>Phone:</label> {{ form.phone }} <br><br>
+    <label>Email:</label> {{ form.email }} <br><br>
+    <label>Budget:</label> {{ form.budget }} <br><br>
+    <label>Requirement:</label> {{ form.requirement }} <br><br>
+    <label>Status:</label> {{ form.status }} <br><br>
+    <button type="submit">Save</button>
+</form>
+<br>
+
+<a href="/crm/">Back to CRM</a>
+</body>
+</html>
