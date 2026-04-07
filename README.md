@@ -199,6 +199,16 @@ python manage.py runserver
 
 
 \## 📸 Demo
+-  Watch working demo here:
+  https://youtu.be/h4XiTx5Vyvw
+
+### 🔍 What this demo shows:
+- Role-based login (Admin / Manager / Employee)
+- Dashboard with live stats (Leads, Converted, Revenue)
+- CRM module (Add / View / Edit / Delete Leads)
+- Lead status tracking system
+- Modern Bootstrap UI (Odoo-style layout)
+
 
 
 
