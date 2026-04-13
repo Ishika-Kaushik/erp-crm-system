@@ -210,6 +210,24 @@ python manage.py runserver
 - Modern Bootstrap UI (Odoo-style layout)
 
 
+\-  Watch working demo here:
+
+&#x20; https://youtu.be/h4XiTx5Vyvw
+
+
+
+\### 🔍 What this demo shows:
+
+\- Role-based login (Admin / Manager / Employee)
+
+\- Dashboard with live stats (Leads, Converted, Revenue)
+
+\- CRM module (Add / View / Edit / Delete Leads)
+
+\- Lead status tracking system
+
+\- Modern Bootstrap UI (Odoo-style layout)
+
 
 
 👉 Screenshots

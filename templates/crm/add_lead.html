@@ -37,6 +37,11 @@
 
 <form method="POST">
     {% csrf_token %}
+    {% if form.errors %}
+        <div style="color:red;">
+            {{ form.errors }}
+        </div>
+    {% endif %}
     <label>Name:</label> {{ form.name }} <br><br>
     <label>Phone:</label> {{ form.phone }} <br><br>
     <label>Email:</label> {{ form.email }} <br><br>

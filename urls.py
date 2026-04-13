@@ -19,6 +19,7 @@ from django.contrib import admin
 from django.urls import path
 from core import views as core_views
 from django.contrib.auth.views import LogoutView
+from sales import views as sales_views
 
 
 urlpatterns = [
@@ -29,5 +30,5 @@ urlpatterns = [
     path('', core_views.home, name='home'),
     path('crm/', core_views.crm_page, name='crm'),
     path('add-lead/', core_views.add_lead, name='add_lead'),
-
+    path('sales/', sales_views.sales_list),
 ]

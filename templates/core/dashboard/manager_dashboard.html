@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% load humanize %}
+{% block content %}
+
+<h3>👨‍💼 Manager Dashboard</h3>
+<p>Welcome {{ request.user.username }}!</p>
+<p>👨‍💼 You can manage team & sales</p>
+
+<div class="row mt-4">
+
+    <div class="col-md-3">
+        <div class="card bg-primary text-white p-3">
+            <h5>Total Leads</h5>
+            <h3>{{ stats.total_leads }}</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-success text-white p-3">
+            <h5>Converted</h5>
+            <h3>{{ stats.converted_leads }}</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-warning text-dark p-3">
+            <h5>Pending</h5>
+            <h3>{{ stats.pending_leads }}</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-info text-white p-3">
+            <h5>Revenue</h5>
+            <h3>{{ currency }} {{ stats.revenue|intcomma }}</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3 mt-3">
+        <div class="card bg-dark text-white p-3">
+            <h5>Conversion Rate</h5>
+            <h3>{{ stats.conversion_rate|floatformat:2 }}%</h3>
+        </div>
+    </div>
+
+</div>
+
+<div class="mt-4">
+    <a href="/crm/" class="btn btn-dark">
+        📊 Manage Leads
+    </a>
+</div>
+
+{% endblock %}

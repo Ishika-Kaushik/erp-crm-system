@@ -1,7 +1,0 @@
-<h1>Manager Dashboard</h1>
-<p>Welcome {{ request.user.username }}!</p>
-<p>👨‍💼 You can manage team & sales</p>
-<form method="POST" action="{% url 'logout' %}">
-    {% csrf_token %}
-    <button type="submit">Logout</button>
-</form>

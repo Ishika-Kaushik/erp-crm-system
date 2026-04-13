@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% load humanize %}
+
+{% block content %}
+
+<h3>Admin Dashboard</h3>
+
+<div class="row mt-4">
+
+    <div class="col-md-3">
+        <div class="card text-white bg-primary p-3">
+            <h5>Total Leads</h5>
+            <h2>{{ stats.total_leads }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-white bg-success p-3">
+            <h5>Converted Leads</h5>
+            <h2>{{ stats.converted_leads }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-white bg-warning p-3">
+            <h5>Total Revenue</h5>
+            <h2>{{ currency }} {{ stats.revenue|intcomma }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-white bg-info p-3">
+            <h5>Conversion Rate</h5>
+            <h2>{{ stats.conversion_rate|floatformat:2 }}%</h2>
+        </div>
+    </div>
+
+</div>
+
+<div class="mt-4">
+    <a href="/admin/" class="btn btn-dark">⚙ Open Admin Panel</a>
+</div>
+
+{% endblock %}
